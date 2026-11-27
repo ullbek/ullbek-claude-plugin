@@ -18,7 +18,7 @@ If the Ullbek tools are available, call the one the user is waiting on: `publish
 - **Claude on the web, desktop or mobile app, or Cowork:** a card appears in the conversation asking them to connect. The user signs in on ullbek.com in the window it opens (Google or email, or a free account made right there) and approves. When they say "done", make the same call again yourself; don't wait for it to be retried.
 - **Claude Code (terminal, VS Code or the desktop app's Code tab):** the result says the server needs sign-in or authentication. Have the user run `/mcp`, choose **plugin:ullbek:ullbek** and pick **Authenticate**; the browser opens Ullbek's sign-in page. When they say "done", make the same call again yourself.
 
-If the user built a draft before connecting, pass the same `site_id` as before, with its key (the part after `.gk_`): the draft moves into their account on that call.
+If the user built a draft before connecting, pass the same `site_id` as before, all of it, exactly as `create_site` returned it: the draft moves into their account on that call.
 
 ## 2. If the Ullbek tools are missing altogether
 
