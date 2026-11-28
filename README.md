@@ -60,4 +60,4 @@ The connector talks only to Ullbek's own API at `api.ullbek.com`. It receives th
 
 ## License
 
-MIT © DeboLabs Pty Ltd
+MIT © Debo Labs Pty Ltd
